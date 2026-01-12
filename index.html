@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Thông Tin Nhân Viên</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Thông Tin Nhân Viên</h1>
+            <p>Vui lòng điền đầy đủ thông tin bên dưới</p>
+        </header>
+
+        <form id="employeeForm">
+            <div class="form-grid">
+                <!-- Personal Info -->
+                <div class="form-section full-width">
+                    <h3>Thông Tin Cá Nhân</h3>
+                </div>
+
+                <div class="form-group">
+                    <label for="MANV">Mã Nhân Viên (MANV)</label>
+                    <input type="text" id="MANV" name="MANV" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="TENNV">Tên Nhân Viên</label>
+                    <input type="text" id="TENNV" name="TENNV" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="NGAYSINH">Ngày Sinh</label>
+                    <input type="date" id="NGAYSINH" name="NGAYSINH">
+                </div>
+
+                <div class="form-group">
+                    <label for="DIACHI">Địa Chỉ</label>
+                    <input type="text" id="DIACHI" name="DIACHI">
+                </div>
+
+                <div class="form-group">
+                    <label for="SĐT">Số Điện Thoại</label>
+                    <input type="tel" id="SĐT" name="SĐT">
+                </div>
+
+                <div class="form-group">
+                    <label for="Email">Email</label>
+                    <input type="email" id="Email" name="Email">
+                </div>
+
+                <div class="form-group">
+                    <label for="HINH">Hình Ảnh</label>
+                    <input type="file" id="HINH" name="HINH" accept="image/*" capture="environment">
+                </div>
+
+                <!-- Job Info -->
+                <div class="form-section full-width">
+                    <h3>Thông Tin Công Việc</h3>
+                </div>
+
+                <div class="form-group">
+                    <label for="CHUCVU">Chức Vụ</label>
+                    <input type="text" id="CHUCVU" name="CHUCVU">
+                </div>
+
+                <div class="form-group">
+                    <label for="PHONGBAN">Phòng Ban</label>
+                    <input type="text" id="PHONGBAN" name="PHONGBAN">
+                </div>
+
+                <div class="form-group">
+                    <label for="PHUTRACH">Phụ Trách</label>
+                    <input type="text" id="PHUTRACH" name="PHUTRACH">
+                </div>
+
+                <div class="form-group">
+                    <label for="TINHTRANG">Tình Trạng</label>
+                    <select id="TINHTRANG" name="TINHTRANG">
+                        <option value="Đang công tác">Đang công tác</option>
+                        <option value="Đã nghỉ việc">Đã nghỉ việc</option>
+                        <option value="Tạm nghỉ">Tạm nghỉ</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="NGAYVAO">Ngày Vào</label>
+                    <input type="date" id="NGAYVAO" name="NGAYVAO">
+                </div>
+
+                <div class="form-group">
+                    <label for="NGAYNGHI">Ngày Nghỉ</label>
+                    <input type="date" id="NGAYNGHI" name="NGAYNGHI">
+                </div>
+
+                <div class="form-group">
+                    <label for="THOIGIANCONGTAC">Thời Gian Công Tác (Số năm)</label>
+                    <input type="number" id="THOIGIANCONGTAC" name="THOIGIANCONGTAC"
+                        placeholder="Nhập số (VD: 2 hoặc 2.5)" step="0.1">
+                </div>
+
+                <!-- System Info -->
+                <div class="form-section full-width">
+                    <h3>Thông Tin Hệ Thống</h3>
+                </div>
+
+                <div class="form-group">
+                    <label for="UserId">User ID</label>
+                    <input type="text" id="UserId" name="UserId">
+                </div>
+
+                <div class="form-group">
+                    <label for="NGUOITAO">Người Tạo</label>
+                    <input type="text" id="NGUOITAO" name="NGUOITAO">
+                </div>
+
+                <div class="form-group">
+                    <label for="PHANQUYEN">Phân Quyền</label>
+                    <input type="text" id="PHANQUYEN" name="PHANQUYEN">
+                </div>
+
+                <div class="form-group">
+                    <label for="GROUP">Group</label>
+                    <input type="text" id="GROUP" name="GROUP">
+                </div>
+
+                <div class="form-group">
+                    <label for="UserIdQly">User ID Quản Lý</label>
+                    <input type="text" id="UserIdQly" name="UserIdQly">
+                </div>
+
+                <div class="form-group">
+                    <label for="Password">Password</label>
+                    <input type="password" id="Password" name="Password">
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="submitBtn">Cập Nhật Thông Tin</button>
+            </div>
+            <div id="statusMessage"></div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
